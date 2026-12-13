@@ -1,13 +1,6 @@
 # 01. Câu hỏi lâm sàng
 
-> Ví dụ đã điền: [01_CLINICAL_QUESTION_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/01_CLINICAL_QUESTION_TEMPLATE.md)
 
-| Mục đích | Chuyển vấn đề y sinh thành câu hỏi trả lời được |
-|---|---|
-| Chuẩn đầu ra | CLO1 |
-| Hạn | Ý tưởng M1 (tuần 4); hoàn thiện M2 (tuần 8) |
-
-Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
 
 ## Bối cảnh
 
