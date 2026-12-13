@@ -1,14 +1,5 @@
 # 02. Kiểm toán dữ liệu
 
-> Ví dụ đã điền: [02_DATA_AUDIT_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/02_DATA_AUDIT_TEMPLATE.md)
-
-| Mục đích | Đánh giá nguồn gốc, quyền sử dụng và chất lượng trước khi phân tích |
-|---|---|
-| Chuẩn đầu ra | CLO2 |
-| Hạn | M2 (tuần 8) |
-
-Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
-
 ## Danh mục và nguồn gốc
 
 **Danh mục dữ liệu** (tệp, định dạng, dung lượng, số bản ghi, số biến)
