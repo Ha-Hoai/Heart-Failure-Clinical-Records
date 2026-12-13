@@ -1,4 +1,4 @@
-# [ĐIỀN M2: tên dự án]
+# Ứng dụng thuật toán học máy  dự đoán tiên lượng bệnh nhân suy tim dựa trên bộ dữ liệu Heart Failure Clinical Data
 
 Mẫu dự án học phần **Thống kê Y sinh và Khoa học Dữ liệu (BSDS)**.
 
@@ -9,7 +9,8 @@ Mẫu dự án học phần **Thống kê Y sinh và Khoa học Dữ liệu (BSD
 > Sau khi tạo repo nhóm, xoá khối này và thay tiêu đề.
 
 ## 1. Mục tiêu dự án
-[ĐIỀN M2: bài toán y sinh và câu hỏi nghiên cứu chính]
+Nghiên cứu này nhắm tới việc xây dựng một mô hình học máy đơn giản có thể dự đoán tiên lượng của bệnh nhân suy
+tim, đồng thời đưa ra kết luận những biến lâm sàng nào có vai trò quan trọng đến kết quả tiên lượng của bệnh nhân.
 
 ## 2. Mô tả dữ liệu
 [ĐIỀN M2: nguồn gốc, cỡ mẫu, biến chính, giấy phép]
