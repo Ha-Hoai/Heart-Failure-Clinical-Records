@@ -4,11 +4,15 @@
 
 **Danh mục dữ liệu** (tệp, định dạng, dung lượng, số bản ghi, số biến)
 
-[ĐIỀN M2: danh mục dữ liệu]
+Tệp:
+Định dạng: .csv
+Dung lượng: 12.1 KB
+Số bản ghi: 299
+Số biến: 13
 
 **Nguồn gốc** (nơi thu thập, thời gian, cách lấy)
 
-[ĐIỀN M2: nguồn gốc]
+Thu thập năm 2015 tại Viện Tim mạch Faisalabad và Bệnh viện Allied, Pakistan, công bố bởi Ahmad và cộng sự và lưu trữ trên UCI/Kaggle
 
 **Giấy phép và quyền phân phối lại** (giấy phép, DUA; khai cả trong data/manifest.yml)
 
