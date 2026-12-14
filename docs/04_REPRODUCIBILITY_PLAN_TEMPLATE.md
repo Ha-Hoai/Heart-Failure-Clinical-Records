@@ -56,7 +56,7 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 -Người chạy: Hiệp, Hoài
 -Kết quả: RSF,CPHR cho kết quả tốt
--Khác biệt: kết quả đánh giá cao hơn
+-Khác biệt: kết quả đánh giá cao hơn, ICI = 0,4837 (vượt mức 0,476 của GBM* và 0,235 của RSF trong Moreno-Sánchez, 2023)
 
 ## Tiêu chí đạt
 
