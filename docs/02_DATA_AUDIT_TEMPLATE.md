@@ -59,7 +59,7 @@ Ghi nhật ký theo dạng sau và điền số lượng thực tế sau khi ch�
 Quy tắc	Số bản ghi bị ảnh hưởng
 Đọc tệp và kiểm tra kích thước 299 × 13	0 bị loại
 Kiểm tra bản ghi trùng lặp	[điền kết quả]
-Kiểm tra ô trống/NA	0 ô thiếu nếu xác nhận trên tệp
+Kiểm tra ô trống/NA: 	0 ô thiếu nếu xác nhận trên tệp
 Kiểm tra kiểu dữ liệu và miền giá trị	[điền số lỗi nếu có]
 Xử lý giá trị ngoại lai/Winsorization	[ghi số giá trị và biến được xử lý; nếu không xử lý, ghi “không áp dụng”]
 Tách tập huấn luyện và kiểm tra	[ghi số bệnh nhân mỗi tập và phương pháp chia]
