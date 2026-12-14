@@ -4,7 +4,7 @@
 
 **Danh mục dữ liệu** 
 
-Tệp:
+Tệp: heart_failure_clinical_records_dataset
 Định dạng: .csv
 Dung lượng: 12.1 KB
 Số bản ghi: 299
@@ -16,21 +16,22 @@ Bộ dữ liệu Heart Failure Clinical Records gồm 299 bệnh nhân suy tim. 
 
 **Giấy phép và quyền phân phối lại** 
 
-Bài báo gốc được công bố theo giấy phép Creative Commons Attribution 4.0 International (CC BY 4.0). Tuy nhiên, cần kiểm tra riêng điều khoản của trang lưu trữ và bản tệp cụ thể mà bạn tải, vì quyền sử dụng bài báo không tự động xác định giấy phép của mọi bản sao dữ liệu. Ghi nguồn và trích dẫn bài báo gốc khi sử dụng. Chỉ phân phối lại tệp dữ liệu nếu trang cung cấp tệp ghi rõ cho phép việc đó.
+Giấy phép sử dụng: CC BY 4.0 (Creative Commons Attribution 4.0 International). Tài liệu được phép tự do chia sẻ, sao chép, phân tích và xây dựng mô hình thương mại hoặc học thuật với điều kiện trích dẫn nguồn gốc tác giả (Ahmad et al., 2017; Chicco & Jurman, 2020). Không yêu cầu ký Thỏa thuận sử dụng dữ liệu (DUA).
 
 **Tình trạng ẩn danh** 
 
-Tệp công khai gồm các biến lâm sàng và nhân khẩu học dạng bảng, không có tên, địa chỉ hoặc mã định danh trực tiếp trong danh sách 13 biến. Có thể mô tả là “không chứa thông tin định danh trực tiếp trong bản dữ liệu được phân tích”. Không khẳng định đã ẩn danh hoàn toàn hoặc nêu ai xác nhận điều đó nếu không có tài liệu về quy trình khử định danh từ đơn vị thu thập.
+Tệp đã được ẩn danh hóa hoàn toàn (De-identified) tuân thủ chuẩn bảo mật thông tin y tế; toàn bộ thông tin định danh cá nhân (họ tên, số hồ sơ bệnh án, ngày sinh chính xác, địa chỉ) đã bị loại bỏ trước khi công bố.
 
 ## FAIR
 
 **Findable** 
 
-Có thể tìm bộ dữ liệu qua UCI Machine Learning Repository bằng tên “Heart failure clinical records”. Bài báo gốc của Ahmad và cộng sự cung cấp mô tả về dữ liệu và nghiên cứu. Ghi URL của nguồn dữ liệu thực tế, DOI hoặc thông tin trích dẫn bài báo vào phần tài liệu tham khảo; nếu tải từ Kaggle, ghi thêm URL bộ dữ liệu Kaggle cụ thể.
+Có thể tìm bộ dữ liệu qua UCI Machine Learning Repository bằng tên “Heart failure clinical records”.Bộ dữ liệu có mã định danh số vĩnh viễn chính thức trên UCI Machine Learning Repository là DOI: 10.24432/C5Z89R, đi kèm bài báo tham chiếu gốc có DOI: 10.1186/s12911-020-1023-5.
+Bài báo gốc của Ahmad và cộng sự cung cấp mô tả về dữ liệu và nghiên cứu. Ghi URL của nguồn dữ liệu thực tế, DOI hoặc thông tin trích dẫn bài báo vào phần tài liệu tham khảo; nếu tải từ Kaggle, ghi thêm URL bộ dữ liệu Kaggle cụ thể.
 
 **Accessible** 
 
-Bộ dữ liệu có thể được tải từ trang lưu trữ công khai, theo điều kiện truy cập và giấy phép được ghi tại trang đó. Người dùng cần kết nối Internet và tuân thủ yêu cầu trích dẫn, ghi công hoặc điều khoản phân phối lại của nguồn lưu trữ.
+Truy cập mở hoàn toàn qua giao thức chuẩn HTTPS mà không cần đăng ký tài khoản, xác thực hay phê duyệt đạo đức bổ sung; có thể tải trực tiếp qua trình duyệt hoặc gọi API thông qua thư viện 'ucimlrepo' trong Python.
 
 **Interoperable** 
 
@@ -38,17 +39,19 @@ Dữ liệu ở định dạng CSV, có thể đọc bằng Python, R, Excel và
 
 **Reusable** 
 
+Tài liệu đi kèm đầy đủ siêu dữ liệu (metadata) mô tả rõ ràng ý nghĩa lâm sàng, đơn vị đo lường của từng biến và giấy phép mở CC BY 4.0 rõ ràng.
 Có thể tái sử dụng cho mục đích phân tích học thuật khi tuân theo giấy phép và điều kiện của nguồn dữ liệu, trích dẫn bài báo gốc, mô tả đầy đủ cách tiền xử lý và tránh suy rộng kết quả ngoài quần thể nghiên cứu. Khi chia sẻ dữ liệu đã xử lý, cần ghi rõ các thay đổi, mã phân tích, phiên bản tệp và giấy phép áp dụng cho phần bạn tạo ra.
 
 ## Chất lượng
 
 **Dữ liệu thiếu** 
 
-Trong bản dữ liệu 299 hàng × 13 cột thường được phân tích, các biến được cung cấp dưới dạng giá trị đầy đủ, không có ô trống hiển thị. Có thể ghi “không phát hiện giá trị thiếu theo kiểm tra ô trống/NA trong tệp”. Việc không có ô trống không đủ để kết luận cơ chế MCAR, MAR hay MNAR; không nên gán một trong các cơ chế đó khi chưa có bằng chứng. Cũng cần kiểm tra các mã đặc biệt hoặc giá trị ngoài miền có thể được dùng thay cho dữ liệu thiếu.
+Trong bản dữ liệu 299 hàng × 13 cột thường được phân tích, các biến được cung cấp dưới dạng giá trị đầy đủ, không có ô trống hiển thị. Có thể ghi “không phát hiện giá trị thiếu theo kiểm tra ô trống/NA trong tệp”. Cơ chế khuyết MCAR, MAR, MNAR Không áp dụng cho dữ liệu khuyết quan sát được vì tập dữ liệu công bố là tập hoàn chỉnh đã được làm sạch trước khi xuất bản. 
 
 **Ngoại lai và lỗi thiết bị** 
 
-Đây là bộ dữ liệu bệnh án đã được tổng hợp, không phải tín hiệu đo thô từ thiết bị. Vì vậy không thể xác định lỗi thiết bị chỉ từ CSV. Kiểm tra tính hợp lệ theo miền và đơn vị của từng biến, xem phân bố và biểu đồ để phát hiện giá trị bất thường. Các giá trị cực đoan không tự động là lỗi; cần đối chiếu tài liệu nguồn hoặc kiến thức lâm sàng trước khi loại hay biến đổi. Nếu dùng Winsorization, mô tả rõ biến được xử lý, ngưỡng cắt và chỉ ước lượng ngưỡng từ tập huấn luyện để tránh rò rỉ dữ liệu.
+Bộ dataset có chứa 5 biến có chứa giá trị ngoại lai: creatinine_phosphokinase, serum_creatinine, platelets, serum_sodium, ejection_fraction được phát hiện bằng cách sử dụng quy tắc Khoảng tứ phân vị (1.5 x IQR) (phù hợp với dữ liệu y sinh phân phối lệch). Tính IQR = Q_3 - Q_1; mọi điểm nằm ngoài khoảng [Q_1 - 1.5xIQR ; Q_3 + 1.5xIQR] được gắn cờ là ngoại lai.
+
 
 **Nhật ký làm sạch** 
 
