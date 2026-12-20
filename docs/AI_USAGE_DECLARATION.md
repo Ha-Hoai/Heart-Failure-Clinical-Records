@@ -6,6 +6,7 @@ Nếu không dùng, thay toàn bộ bảng bằng câu: "Không sử dụng côn
 
 | Công cụ và phiên bản | Ngày | Mục đích | Phần bị ảnh hưởng | Cách kiểm chứng | Sai sót đã phát hiện |
 |---|---|---|---|---|---|
-| [ĐIỀN M1: công cụ] | [ĐIỀN M1: ngày] | [ĐIỀN M1: mục đích] | [ĐIỀN M1: phần] | [ĐIỀN M1: kiểm chứng] | [ĐIỀN M1: sai sót] |
+| NotebookLM | ngày 13-20/12/2026 | chạy mô hình | kết quả  | kiểm tra lại thuật toán với từng bước | chia tập đầu vào chưa chuẩn xác ( tự chia ) dẫn tới mô hình còn nhầm lẫn |
+| Gemini | ngày 13-20/12/2026 | giải thích ý nghĩa của các chỉ số | so sánh kết quả  | tạo file gộp chung các kết quả lại rồi xem | đánh giá chưa đúng với mô hình do không nắm được đầu đuôi cách chạy với các chỉ số trong bài báo |
 
 Chúng tôi chịu trách nhiệm hoàn toàn về bài nộp. Không đưa dữ liệu nhận diện được hoặc dữ liệu hạn chế truy cập vào công cụ AI.
